@@ -1,0 +1,16 @@
+@use "../abstracts/index" as *;
+
+@use "../modules/navbar";
+
+main {
+    #capsule {
+        background-color: $cards-fond;
+        margin-top: 2vw;
+        max-width: 33vw;
+        padding: 2vw;
+        border-radius: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-self: center;
+    }
+}

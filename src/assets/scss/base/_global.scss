@@ -1,6 +1,9 @@
 @use "../abstracts/index" as *;
 
-* {
-    color: $texte-principal;
+html {
     background-color: $fond-principal;
+}
+* {
+    margin: 0;
+    padding: 0;
 }

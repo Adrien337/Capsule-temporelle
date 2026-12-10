@@ -1,0 +1,17 @@
+nav h1 {
+  display: flex;
+  justify-self: center;
+}
+
+main #capsule {
+  background-color: #FFFFFF;
+  margin-top: 2vw;
+  max-width: 33vw;
+  padding: 2vw;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+}
+
+/*# sourceMappingURL=capsule.css.map */

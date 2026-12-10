@@ -1,0 +1,35 @@
+nav h1 {
+  display: flex;
+  justify-self: center;
+}
+
+main #accueil {
+  margin: 1vw 0 0 2vw;
+  background-color: #FFFFFF;
+  max-width: 7vw;
+  padding: 1vw;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+main #form {
+  margin: 2vw 0 0 2vw;
+  background-color: #FFFFFF;
+  max-width: 25vw;
+  padding: 1vw;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+}
+main #form button {
+  background-color: #F5F0E6;
+  padding: 0.5vw;
+  border-radius: 20px;
+}
+main #form button:hover {
+  background-color: #394D50;
+  color: #B89460;
+}
+
+/*# sourceMappingURL=ajout.css.map */
